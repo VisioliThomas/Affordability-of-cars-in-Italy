@@ -1,0 +1,2 @@
+At first i chose the companies in Europe that sold more grocery products, like toothpaste, pasta, snacks and so on.
+Then i joined the data with Open Food Facts, Open Beauty Facts, Open Products Facts, FoodDrinkEurope and filtered only the records i'm interested in.
