@@ -1,2 +1,15 @@
-At first i chose the companies in Europe that sold more grocery products, like toothpaste, pasta, snacks and so on.
-Then i joined the data with Open Food Facts, Open Beauty Facts, Open Products Facts, FoodDrinkEurope and filtered only the records i'm interested in.
+Owning and driving a car really became more expensive in the 
+last from 2012 to today compared to the average wage and average fuel costs by region?
+If car did became more expensive, they also became a more safe investment or the average life-span shrank?
+Who is the car manufactory who least exploit their customer?
+
+From 2012 to October 2026
+
+At first i searched for the top 50 most sold car for each Years using UNRAE's data. I was able to find the top 50 from 2012 to October 2026 ( excluding 2016 ) and only the top 10 from 2002 to 2011. Because i wanted to study from the introduction of the Euro to the present i chose to proceed with the top 10.
+I merged all the csv together and cleaned the data's (shown in the sezione apposta )
+
+
+
+I can then group the single car for each in Year in the corrisponding brand or something like that
+Then i'll find the prices of each single car and so i can analyze prices per year.
+At this point i can create 2 graph, one with cars sold, and one line graph with the average price per year.
