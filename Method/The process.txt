@@ -3,11 +3,11 @@ last from 2012 to today compared to the average wage and average fuel costs by r
 If car did became more expensive, they also became a more safe investment or the average life-span shrank?
 Who is the car manufactory who least exploit their customer?
 
-From 2012 to October 2026
+From 2008 to 2024.
 
 At first i searched for the top 50 most sold car for each Years using UNRAE's data. I was able to find the top 50 from 2012 to October 2026 ( excluding 2016 ) and only the top 10 from 2002 to 2011. Because i wanted to study from the introduction of the Euro to the present i chose to proceed with the top 10.
 I merged all the csv together and cleaned the data's (shown in the sezione apposta )
-
+Then i searched for the average gross salary from 2002 to 2025. I used MEF's data, but because before the Year 2008 the data format changed, i prefered to not include in this study the Years from 2002 to 2007. 2025's data is not out yet so i also chose to not include 2025.
 
 
 I can then group the single car for each in Year in the corrisponding brand or something like that

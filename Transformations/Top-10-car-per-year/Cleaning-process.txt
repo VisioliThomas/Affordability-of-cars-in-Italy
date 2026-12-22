@@ -1,0 +1,15 @@
+For the top 10s:
+In the merged_data_v1 i:
+I Extracted the ranking of top 50 and top 10 sold cars from UNRAE's PDF using Tabula, obtaining the CSVs. 
+Then i manually checked and merged all the tables in a single CSV. 
+In the merging process i also had to create a column for the Year record so i could be able to distinguish per Years. I also had reorganize the top 10 from 2002 and 2011 because Tabula didn't created the cvs correctly.
+
+Version v2:
+I removed the blank records and compatted everything.
+I used OpenRefine to make sure datas are consistent, findind that in Row 135 "MITO" is writteng "MI.TO" and i corrected it.
+The records from 2002 to 2011 had Brand and Model all in one cell, so i used Excell func to split them.
+I added, for the records without it, the rank.
+
+Version v3:
+I removed the record from 11th to 50th for each year.
+I removed the records from the Years 2025 and 2026 and from 2002 and 2007 because MEF's data before 2008 use a different format and to be sure have a good analysis i prefered to not include them. Also, MEF's did not published data for 2025 and 2026.
