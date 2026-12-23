@@ -1,0 +1,7 @@
+https://www.rivaluta.it/prezzi/prezzi-benzina.asp#tabella-benzina
+Version v1:
+I deleted the Inflazione annua NIC and Gasolio var. da inizio periodo and Gasolio Riscaldamento.
+I Ordered per year and cleaned the prices record deleting "â‚¬/L"
+
+Version v2:
+I grouped per year calculating the averages

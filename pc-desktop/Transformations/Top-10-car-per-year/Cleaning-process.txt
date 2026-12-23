@@ -1,0 +1,9 @@
+For the top 10s:
+In the merged_data_v1 i:
+I merged the csv of the data from year 2008 to 2024, creating a column for the year and adding the yearly rank for each car.
+
+Version v2:
+The records from 2008 to 2011 had Brand and Model all in one cell, so i used Excell func to split them.
+I used OpenRefine to make sure datas are consistent, findind that in Row 135 "MITO" is writteng "MI.TO" and i corrected it.
+I added, for the records without it, the rank.
+I removed the record from 11th to 50th for each year.

@@ -1,0 +1,9 @@
+MEF
+Version v1:
+i merged all the file from 2008 to 2024, keeping only the datas and adding the Year record.
+
+Version v2:
+i deleted all the not usefull datas, keeping only Numero Contribuenti and Media. i also cleaned, deleting all the "Ammontare e media in migliaia di euro" rows and the blanks one. I also translated everything.
+
+Version v3
+I merged Trentino Alto Adige (P.A. Trento) and Trentino Alto Adige (P.A. Bolzano) into Trentino Alto Adige doing a weighted average 
